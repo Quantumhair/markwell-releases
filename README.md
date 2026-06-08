@@ -4,6 +4,12 @@ Download builds of **Markwell**, the Markdown viewer for Windows.
 
 Open any `.md` file like a normal file, read it cleanly with tables and formatting rendered, edit it lightly without learning Markdown syntax, and send it where it needs to go (Slack, Notion, Google Docs) with the formatting intact.
 
+## Watch the demo
+
+[![Watch the Markwell demo on Loom](https://cdn.loom.com/sessions/thumbnails/76e7689c20264cf7a0db0542def7482b-with-play.gif)](https://www.loom.com/share/76e7689c20264cf7a0db0542def7482b)
+
+[See Markwell in action (Loom)](https://www.loom.com/share/76e7689c20264cf7a0db0542def7482b)
+
 ## Download
 
 Grab the latest installer from the [**Releases**](https://github.com/Quantumhair/markwell-releases/releases) page.
